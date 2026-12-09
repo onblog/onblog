@@ -8,6 +8,8 @@
 
 软件工程师 & UI 设计 · Java / JavaScript · Cloudflare Workers
 
+✉️ <a href="mailto:hello@wordtk.com">hello@wordtk.com</a>
+
 <br/>
 
 <img alt="协议" src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-AGPL--3.0--only-6b7280?style=flat-square">
