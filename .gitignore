@@ -1,0 +1,9 @@
+node_modules
+.wrangler
+dev.vars
+.dev.vars
+.DS_Store
+*.log
+
+# Local environment (never commit the production domain)
+.env

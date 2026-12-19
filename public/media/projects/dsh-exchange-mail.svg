@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="dsh-exchange-mail">
+  <defs>
+    <linearGradient id="dsh-exchange-mail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd1c4"/>
+      <stop offset="1" stop-color="#2f8f83"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="12" width="52" height="40" rx="10" fill="url(#dsh-exchange-mail)"/>
+  <path d="M10 19l22 16 22-16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="6" y="12" width="52" height="40" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+</svg>
